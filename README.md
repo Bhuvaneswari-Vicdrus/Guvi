@@ -1,3 +1,7 @@
+
+Note: Kindly ignore the existing Guvi repository contents and folders that are unrelated to this project.
+Any other folders or branches present in the repository were pushed previously by mistake and are not part of this assignment submission.
+
 # Contact Management System Automation Framework
 
 ## Project Overview
